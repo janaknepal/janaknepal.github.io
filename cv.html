@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Janak Nepal · Curriculum Vitae</title>
+  <meta name="robots" content="noindex">
+  <!--
+    Source for assets/cv/Janak-Nepal-CV.pdf. Content comes from assets/js/data.js.
+    To regenerate the PDF after editing data.js, see README.md.
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <style>
+    @page { size: A4; margin: 14mm 15mm; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Manrope", system-ui, sans-serif; font-size: 10pt; line-height: 1.5; color: #1d2a24; background: #fff; }
+    .page { max-width: 180mm; margin: 0 auto; }
+    @media screen { body { background: #e9e5d8; } .page { background: #fff; padding: 16mm; margin: 24px auto; box-shadow: 0 10px 40px rgba(0,0,0,.15); } }
+    header { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; padding-bottom: 12px; border-bottom: 2px solid #D4AF37; }
+    h1 { font-family: "Playfair Display", Georgia, serif; font-size: 26pt; margin: 0; color: #102B22; letter-spacing: .5px; line-height: 1.1; }
+    .role { margin: 4px 0 0; font-weight: 700; color: #8A6A12; font-size: 10.5pt; letter-spacing: .3px; }
+    .tagline { margin: 4px 0 0; font-style: italic; color: #4a5a52; font-size: 9.5pt; }
+    .contact { text-align: right; font-size: 9pt; line-height: 1.6; color: #33443b; }
+    .contact a { color: inherit; text-decoration: none; }
+    h2 { font-family: "Playfair Display", Georgia, serif; font-size: 13pt; color: #102B22; margin: 16px 0 8px; padding-bottom: 3px; border-bottom: 1px solid #e3d9b8; }
+    p { margin: 0 0 6px; }
+    .item { margin-bottom: 8px; break-inside: avoid; }
+    .item-head { display: flex; justify-content: space-between; gap: 12px; font-weight: 700; color: #102B22; }
+    .item-sub { color: #6b5414; font-weight: 600; font-size: 9.5pt; }
+    .muted { color: #5b6a62; }
+    ul { margin: 4px 0 0; padding-left: 16px; }
+    li { margin-bottom: 2px; }
+    .skills { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 20px; }
+    .skills div { break-inside: avoid; }
+    .skills strong { color: #102B22; }
+    .proj { margin-bottom: 7px; break-inside: avoid; }
+    .proj-head { display: flex; justify-content: space-between; gap: 10px; }
+    .proj-head strong { color: #102B22; }
+    .badge { font-size: 7.5pt; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; color: #6b5414; border: 1px solid #D4AF37; border-radius: 10px; padding: 0 7px; white-space: nowrap; height: fit-content; }
+    .tech { font-size: 8.5pt; color: #6b5414; }
+    .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; }
+  </style>
+</head>
+<body>
+  <div class="page" id="cv"></div>
+  <script src="assets/js/data.js"></script>
+  <script>
+    (function () {
+      var S = window.SITE, P = S.profile;
+      var e = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+      var h = "";
+      h += '<header><div><h1>' + e(P.name) + '</h1><p class="role">' + e(P.title) + '</p><p class="tagline">“' + e(P.tagline) + '”</p></div>';
+      h += '<div class="contact"><div><a href="mailto:' + e(P.email) + '">' + e(P.email) + '</a></div>';
+      h += '<div><a href="' + e(P.github) + '">' + e(P.github.replace(/^https?:\/\//, "")) + '</a></div>';
+      if (P.linkedin) h += '<div><a href="' + e(P.linkedin) + '">' + e(P.linkedin.replace(/^https?:\/\/(www\.)?/, "")) + '</a></div>';
+      h += '<div>janaknepal.github.io</div><div>' + e(P.location) + '</div></div></header>';
+
+      h += '<h2>Profile</h2><p>Electrical and Electronics Engineer with a strong interest in software development, artificial intelligence, computer science, mathematics, automation and emerging technologies. Started in engineering with an early interest in practical problem-solving and programming, and expanded into software engineering, web application development, embedded systems, automation and AI applications. Currently an IT educator teaching BICTE students through practical examples, projects and real-world applications.</p>';
+
+      h += '<h2>Experience</h2>';
+      S.experience.forEach(function (x) {
+        h += '<div class="item"><div class="item-head"><span>' + e(x.role) + '</span><span class="muted">' + e(x.period) + '</span></div>';
+        h += '<div class="item-sub">' + e([x.org, x.location].filter(Boolean).join(", ")) + '</div><ul>';
+        x.points.forEach(function (p) { h += '<li>' + e(p) + '</li>'; });
+        h += '</ul></div>';
+      });
+
+      h += '<h2>Education</h2>';
+      S.education.forEach(function (x) {
+        var where = [x.school, x.place].filter(Boolean).join(", ");
+        h += '<div class="item"><div class="item-head"><span>' + e(x.degree) + '</span><span class="muted">' + e(x.year) + '</span></div>' + (where ? '<div class="item-sub">' + e(where) + '</div>' : '') + '</div>';
+      });
+
+      h += '<h2>Technical Skills</h2><div class="skills">';
+      S.skills.forEach(function (s) { h += '<div><strong>' + e(s.group) + ':</strong> ' + e(s.items.join(", ")) + '</div>'; });
+      h += '</div>';
+
+      h += '<h2>Projects</h2>';
+      S.projects.forEach(function (p) {
+        h += '<div class="proj"><div class="proj-head"><strong>' + e(p.title) + '</strong><span class="badge">' + e(p.status) + '</span></div>';
+        h += '<div>' + e(p.summary) + '</div>';
+        if (p.tech && p.tech.length) h += '<div class="tech">' + e(p.tech.join(" · ")) + '</div>';
+        h += '</div>';
+      });
+      if (S.concepts && S.concepts.length) {
+        h += '<p class="muted"><strong>Concepts:</strong> ' + e(S.concepts.map(function (c) { return c.title; }).join(", ")) + '</p>';
+      }
+
+      h += '<h2>Teaching &amp; Interests</h2><div class="cols"><div><strong>Teaching areas</strong><ul>';
+      S.teaching.subjects.forEach(function (s) { h += '<li>' + e(s) + '</li>'; });
+      h += '</ul></div><div><strong>Areas of exploration</strong><ul>';
+      S.exploration.forEach(function (x) { h += '<li>' + e(x.title) + '</li>'; });
+      h += '</ul></div></div>';
+
+      document.getElementById("cv").innerHTML = h;
+    })();
+  </script>
+</body>
+</html>
