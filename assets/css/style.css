@@ -910,6 +910,7 @@ body.nav-open { overflow: hidden; }
   .nav-toggle { display: none; }
   .site-nav {
     position: static; visibility: visible; opacity: 1; transform: none;
+    height: auto; /* reset the mobile panel height, or the nav covers the page below the header */
     background: none; padding: 0; overflow: visible;
   }
   .site-nav ul { display: flex; gap: 2px; }
