@@ -31,16 +31,25 @@ window.SITE = {
     {
       role: "IT Teacher – BICTE",
       org: "Mahakavi Devkota Campus",
-      location: "Nepal",
-      period: "Current",
+      location: "Sunawal - 4, Nawalparasi",
+      period: "Since July 2026",
       points: [
-        "Teaching Information Technology concepts.",
-        "Preparing lessons and practical learning materials.",
-        "Introducing students to programming and software development.",
-        "Guiding students through real-world software projects.",
-        "Exploring AI-assisted learning and development.",
-        "Helping students connect theoretical concepts with practical applications."
+        "Teaching Information and Technology"
       ]
+    },
+    {
+      role: "Virtual Estimator",
+      org: "Insulation Easy",
+      location: "Melbourne, Australia",
+      period: "September 2021 to October 2025",
+      points: []
+    },
+    {
+      role: "Computer Teacher and Technical Coordinator",
+      org: "Wisdom English Boarding School",
+      location: "Tansen - 7, Palpa",
+      period: "May 2016 to April 2021",
+      points: []
     }
   ],
 

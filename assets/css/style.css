@@ -898,6 +898,11 @@ body.nav-open { overflow: hidden; }
   .skills-grid { grid-template-columns: repeat(3, 1fr); }
   .skill-card:nth-child(5), .skill-card:nth-child(6) { grid-column: span 2; }
   .project-grid { grid-template-columns: repeat(3, 1fr); }
+  /* experience: three cards side by side, each stacked inside */
+  .experience-list { grid-template-columns: repeat(3, 1fr); }
+  .exp-card { grid-template-columns: 1fr; align-content: start; padding: 32px 28px; gap: 22px; }
+  .exp-role { font-size: 1.4rem; }
+  .exp-points { grid-template-columns: 1fr; }
   .eng-grid { grid-template-columns: 1.15fr .85fr; gap: 56px; }
   .teach-intro { grid-template-columns: 1fr 1fr; gap: 56px; align-items: end; }
   .subject-list { grid-template-columns: repeat(4, 1fr); }

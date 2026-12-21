@@ -102,7 +102,7 @@
           <p class="exp-org">${esc(x.org)}</p>
           ${x.location ? `<p class="exp-loc">${icon("pin")}${esc(x.location)}</p>` : ""}
         </div>
-        <ul class="exp-points">${(x.points || []).map((p) => `<li>${esc(p)}</li>`).join("")}</ul>
+        ${x.points && x.points.length ? `<ul class="exp-points">${x.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}
       </article>`
       )
       .join("");
