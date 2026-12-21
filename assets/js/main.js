@@ -394,7 +394,7 @@
     const apply = (t) => {
       root.setAttribute("data-theme", t);
       btn.setAttribute("aria-label", t === "dark" ? "Switch to light theme" : "Switch to dark theme");
-      if (meta) meta.setAttribute("content", t === "dark" ? "#102B22" : "#F7F2E4");
+      if (meta) meta.setAttribute("content", t === "dark" ? "#3E362E" : "#F5EEE6");
     };
     apply(root.getAttribute("data-theme") || "dark");
     btn.addEventListener("click", () => {
@@ -510,7 +510,7 @@
     const G = 36;
     let W = 0, H = 0, traces = [], pulses = [], running = false, raf = 0;
 
-    const gold = () => getComputedStyle(document.documentElement).getPropertyValue("--gold").trim() || "#D4AF37";
+    const gold = () => getComputedStyle(document.documentElement).getPropertyValue("--gold").trim() || "#AC8968";
 
     function build() {
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
