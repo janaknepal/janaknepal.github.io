@@ -396,7 +396,7 @@
       btn.setAttribute("aria-label", t === "dark" ? "Switch to light theme" : "Switch to dark theme");
       if (meta) meta.setAttribute("content", t === "dark" ? "#3E362E" : "#F5EEE6");
     };
-    apply(root.getAttribute("data-theme") || "dark");
+    apply(root.getAttribute("data-theme") || "light");
     btn.addEventListener("click", () => {
       const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
       apply(next);
