@@ -269,6 +269,10 @@ body.nav-open { overflow: hidden; }
   background: linear-gradient(100deg, var(--gold) 0%, var(--gold-2) 45%, var(--gold) 70%);
   -webkit-background-clip: text; background-clip: text;
   -webkit-text-fill-color: transparent;
+  /* Extend the painted box so the gradient covers descenders (e.g. Playfair's "J"),
+     with matching negative margin so the layout spacing is unchanged. */
+  padding: .08em 0 .22em;
+  margin: -.08em 0 -.22em;
 }
 [data-theme="light"] .hero-name { background: none; -webkit-text-fill-color: currentColor; }
 .hero-role {
