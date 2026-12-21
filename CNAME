@@ -1,1 +1,5 @@
-janaknepal.com.np
+A	@	185.199.108.153	DNS only
+A	@	185.199.109.153	DNS only
+A	@	185.199.110.153	DNS only
+A	@	185.199.111.153	DNS only
+CNAME	www	janaknepal.github.io	DNS only
