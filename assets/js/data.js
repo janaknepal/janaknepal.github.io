@@ -175,25 +175,6 @@ window.SITE = {
       image: "", repo: "", demo: ""
     },
     {
-      id: "ev-charge",
-      title: "EV Charge Management Platform",
-      category: "web",
-      icon: "bolt",
-      status: "In Progress",
-      summary: "An electric vehicle charging management platform for station owners and their branches.",
-      problem: "Charging station owners need a single view of chargers, sessions and energy use across every branch.",
-      features: [
-        "Charging station management",
-        "Branch management",
-        "Charger availability monitoring",
-        "Charging session management",
-        "Energy utilization reporting",
-        "Owner and branch dashboards"
-      ],
-      tech: ["React", "Node.js", "PostgreSQL", "Prisma", "Redis", "OCPP"],
-      image: "", repo: "", demo: ""
-    },
-    {
       id: "smart-home",
       title: "Smart Home Automation",
       category: "embedded",
@@ -231,33 +212,11 @@ window.SITE = {
       ],
       tech: ["RS485", "Microcontroller"],
       image: "", repo: "", demo: ""
-    },
-    {
-      id: "ai-education",
-      title: "AI in Education",
-      category: "ai",
-      icon: "spark",
-      status: "In Progress",
-      summary: "Practical exploration of artificial intelligence in education and programming.",
-      problem: "Students hear a lot about AI but rarely see how to use it practically for learning and programming.",
-      features: [
-        "AI programming workshops",
-        "AI-assisted development",
-        "Student-focused AI learning",
-        "Customized AI workflows",
-        "Practical AI applications"
-      ],
-      tech: [],
-      image: "", repo: "", demo: ""
     }
   ],
 
   // Smaller ideas shown under the main project grid
-  concepts: [
-    { title: "Jeevan Connect", summary: "Blood donor search application.", status: "Concept" },
-    { title: "Student Management System", summary: "Student records and administration.", status: "Concept" },
-    { title: "Garment Management System", summary: "Operations management for a garment business.", status: "Concept" }
-  ],
+  concepts: [],
 
   teaching: {
     subjects: [

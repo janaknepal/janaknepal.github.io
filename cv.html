@@ -32,9 +32,6 @@
     .muted { color: #6E6155; }
     ul { margin: 4px 0 0; padding-left: 16px; }
     li { margin-bottom: 2px; }
-    .skills { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 20px; }
-    .skills div { break-inside: avoid; }
-    .skills strong { color: #3E362E; }
     .proj { margin-bottom: 7px; break-inside: avoid; }
     .proj-head { display: flex; justify-content: space-between; gap: 10px; }
     .proj-head strong { color: #3E362E; }
@@ -66,11 +63,6 @@
         x.points.forEach(function (p) { h += '<li>' + e(p) + '</li>'; });
         h += '</ul></div>';
       });
-
-
-      h += '<h2>Technical Skills</h2><div class="skills">';
-      S.skills.forEach(function (s) { h += '<div><strong>' + e(s.group) + ':</strong> ' + e(s.items.join(", ")) + '</div>'; });
-      h += '</div>';
 
       h += '<h2>Projects</h2>';
       S.projects.forEach(function (p) {
